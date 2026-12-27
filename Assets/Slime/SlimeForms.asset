@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 963611ba6c99eac42aa0bef79d9b30da, type: 3}
+  m_Name: SlimeForms
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeForms
+  idle:
+    frames:
+    - {fileID: 4438370541146361172, guid: 9a005542df9892045a7dceec19fc43bf, type: 3}
+    - {fileID: -6096036898902950371, guid: bc5847ee72ef4a446ac75d89cd287f0e, type: 3}
+    - {fileID: -4206182029356070008, guid: 26156a2e960227e4bbcbd2c9d60ab945, type: 3}
+    - {fileID: 4944743354378293129, guid: a811288eb3c337d4090de31ed5a8d134, type: 3}
+    - {fileID: -8462434610811941584, guid: 4ee8e612392ecbd43b587b422c085210, type: 3}
+    - {fileID: -2080136208065249657, guid: d1d77e1d93c0e5a46b721e24e37678b8, type: 3}
+    fps: 8
+    loop: 1
+  move:
+    frames:
+    - {fileID: -1313351666909392654, guid: 9b6800a64f7e8894ab4cd7080999dc56, type: 3}
+    - {fileID: 1409994361365330800, guid: 91af613e785a17143897371359e42ca5, type: 3}
+    - {fileID: 7631975199035128846, guid: 1163ad1edfd8768459af6a56f7e9ddf6, type: 3}
+    - {fileID: -1696643550343685153, guid: 8c558c022f43f7c4b99d206c2d29b002, type: 3}
+    - {fileID: 2893705149071688067, guid: 4463f74292afaef419a79560fb18ce81, type: 3}
+    - {fileID: 228364172943583096, guid: 84c1d4a27d32a574bb46066d4cd4bf62, type: 3}
+    - {fileID: 7683064575340464720, guid: 0d6df7d8be330414f909e0fb1b4e1535, type: 3}
+    - {fileID: -2772902951563112850, guid: 47c021997bc3d0241a671bf681e2aaa9, type: 3}
+    fps: 8
+    loop: 1
+  lean:
+    frames:
+    - {fileID: 7874042757035248810, guid: 7f42b7934c3346c4ea46cbcb3c3ef0e7, type: 3}
+    - {fileID: 941994186881944539, guid: b9b2e8ccd6f8d984cb644f79b674b631, type: 3}
+    - {fileID: -1858308619747963631, guid: 8e6a302b588ab5841bda9f3c324ea616, type: 3}
+    - {fileID: 843009691203828828, guid: b8396843f6717304582b6e16a1fd30a8, type: 3}
+    fps: 8
+    loop: 0
+  jump:
+    frames:
+    - {fileID: 2411304392254273095, guid: 5f19ed9a02bdf1c48af2912b19885976, type: 3}
+    - {fileID: -8817821770894414881, guid: b54faf488cf6b054da134979bb0deb64, type: 3}
+    - {fileID: -2454067710482885068, guid: 646cd099626c8c54cac0bbb08ac5af8e, type: 3}
+    - {fileID: -3190789033415698611, guid: 3a0856d4fd00fe64f9f256506c88eabb, type: 3}
+    - {fileID: -8395535236960873185, guid: 8c3138e989370df4d994641adacaf474, type: 3}
+    - {fileID: -6922990306849381180, guid: a3fdf128f6cead54394f8a39ffe3432b, type: 3}
+    - {fileID: -8640446575423291513, guid: 4e81d7bc8afa4cd459196646001b061c, type: 3}
+    - {fileID: -49813850336892115, guid: 1201edd4a4c79124a9e3002b81b6bce6, type: 3}
+    fps: 8
+    loop: 1
